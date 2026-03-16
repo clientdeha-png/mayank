@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <style>
@@ -10,10 +9,9 @@ body{
 margin:0;
 overflow:hidden;
 background:black;
-font-family:sans-serif;
 }
 
-/* page 3 */
+/* PAGE 3 */
 
 #page3{
 position:absolute;
@@ -25,45 +23,44 @@ align-items:center;
 background:black;
 }
 
-video{
+/* VIDEO */
+
+#birthdayVideo{
 width:100%;
-height:100%;
+height:100vh;
 object-fit:cover;
 }
 
-/* page 4 */
+/* PAGE 4 */
 
 #page4{
 position:absolute;
 width:100%;
 height:100vh;
-background:#ffe6f0;
 display:none;
 justify-content:center;
 align-items:center;
-flex-direction:column;
+background:black;
 }
 
-#page4 img{
-width:300px;
-border-radius:20px;
-box-shadow:0 10px 30px rgba(0,0,0,0.3);
-}
-
-#page4 h1{
-color:#ff4d88;
+#muskanImage{
+width:100%;
+height:100vh;
+object-fit:cover;
 }
 
 </style>
 </head>
 
+
 <body>
 
-<!-- PAGE 3 -->
+
+<!-- PAGE 3 (VIDEO) -->
 
 <div id="page3">
 
-<video id="birthdayVideo" autoplay>
+<video id="birthdayVideo" autoplay muted playsinline>
 
 <source src="megumi.mp4" type="video/mp4">
 
@@ -71,15 +68,17 @@ color:#ff4d88;
 
 </div>
 
-<!-- PAGE 4 -->
+
+
+<!-- PAGE 4 (IMAGE) -->
 
 <div id="page4">
 
-<img src="mayank.jpg">
-
-<h1>Happy Birthday Muskan 🎉</h1>
+<img id="muskanImage" src="mayanak.jpg">
 
 </div>
+
+
 
 <script>
 
@@ -88,11 +87,13 @@ const video = document.getElementById("birthdayVideo");
 video.onended = function(){
 
 document.getElementById("page3").style.display="none";
+
 document.getElementById("page4").style.display="flex";
 
 };
 
 </script>
+
 
 </body>
 </html>
