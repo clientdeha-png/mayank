@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+margin:0;
+overflow:hidden;
+background:black;
+font-family:sans-serif;
+}
+
+/* page 3 */
+
+#page3{
+position:absolute;
+width:100%;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:black;
+}
+
+video{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* page 4 */
+
+#page4{
+position:absolute;
+width:100%;
+height:100vh;
+background:#ffe6f0;
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+#page4 img{
+width:300px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+#page4 h1{
+color:#ff4d88;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 3 -->
+
+<div id="page3">
+
+<video id="birthdayVideo" autoplay>
+
+<source src="file:///C:/Users/HP/Downloads/WhatsApp%20Video%202026-03-16%20at%2011.25.25%20PM.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<!-- PAGE 4 -->
+
+<div id="page4">
+
+<img src="file:///C:/Users/HP/OneDrive/Pictures/WhatsApp%20Image%202025-03-02%20at%2019.37.17_a77591b8.jpg">
+
+<h1>Happy Birthday Muskan 🎉</h1>
+
+</div>
+
+<script>
+
+const video = document.getElementById("birthdayVideo");
+
+video.onended = function(){
+
+document.getElementById("page3").style.display="none";
+document.getElementById("page4").style.display="flex";
+
+};
+
+</script>
+
+</body>
+</html>
